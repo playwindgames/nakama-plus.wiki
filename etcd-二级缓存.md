@@ -98,6 +98,23 @@ Nakama 的集群缓存实现非常精巧，它采用了一个 **分层缓存（L
 
 -   `tags` (array of strings): 标签。你可以为一批缓存项打上相同的标签，然后通过 `localcacheDelete` 或 `localcacheClear` 一次性删除所有带有该标签的缓存，非常适合批量失效场景。
 
+
+### 前缀配置
+
+支持为应用设置缓存前缀
+
+```yaml
+cluster:
+  gossip_bindaddr: "0.0.0.0"
+  gossip_bindport: 7335
+  etcd:
+    endpoints:
+      - "127.0.0.1:2379"
+   
+  cache:
+    prefix: "nakama"
+```
+
 ### 代码示例
 
 #### JavaScript (runtime_javascript_nakama.js)
