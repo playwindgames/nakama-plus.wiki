@@ -1,9 +1,6 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com)
-    * [Install Kingfisher](https://github.com)
-    * [Cheat Sheet](https://github.com)
-* [API Reference](http://)
+* [Getting Started](https://github.com)
 
 ## Cluster 功能文档
 
