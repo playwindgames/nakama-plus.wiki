@@ -7,7 +7,7 @@
 
 ## Cluster 功能文档
 
-* [etcd二级缓存](https://github.com/)
+* [etcd二级缓存](https://github.com/playwindgames/nakama-plus/wiki/etcd-%E4%BA%8C%E7%BA%A7%E7%BC%93%E5%AD%98)
 
 ## Communication
 
