@@ -5,9 +5,9 @@
     * [Cheat Sheet](https://github.com)
 * [API Reference](http://)
 
-## Migration Guide
+## Cluster 功能文档
 
-* [3.0 Migration Guide](https://github.com/)
+* [etcd二级缓存](https://github.com/)
 
 ## Communication
 
